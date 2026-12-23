@@ -1,0 +1,11 @@
+# Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later
+**
+!subsync-server/
+subsync-server/**
+!subsync-server/LICENSE
+!subsync-server/requirements.txt
+!subsync-server/server.py
+!subsync-server/pair_server.py
+!subsync-server/engine.py
+!subsync-server/provision.py
+!subsync-server/start.py

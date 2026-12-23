@@ -1,0 +1,12 @@
+# Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later
+services:
+  speech:
+    build:
+      context: .
+      dockerfile: subsync-server/Dockerfile
+    init: true
+    restart: unless-stopped
+    volumes:
+      - identity:/state
+volumes:
+  identity:

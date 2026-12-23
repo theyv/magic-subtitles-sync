@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later -->
+<addon id="service.magic.subsync" name="Magic Subtitles Sync" version="0.6.0" provider-name="theyv">
+ <requires>
+  <import addon="xbmc.python" version="3.0.0" />
+  <import addon="script.module.requests" version="2.25.1+matrix.1" />
+ </requires>
+ <extension point="xbmc.service" library="service.py"/>
+ <extension point="xbmc.addon.metadata">
+  <summary lang="en_GB">Periodically align downloaded subtitles to sampled audio</summary>
+  <summary lang="pl_PL">Dopasowuj pobrane napisy do dźwięku podczas odtwarzania</summary>
+  <description lang="en_GB">The README names the tested platforms: https://github.com/theyv/magic-subtitles-sync. On Windows, sound analysis needs an installed FFmpeg. Works locally by default. A paired or entered home server receives audio and cue times. Two switches in the settings, both off by default, allow sending 65-second audio clips and cue times with placeholder text to sync.opensubtitles.com: one applies without a home server, the other only when the home server fails. Disable Magic Subtitles Sync to stop sampling.</description>
+  <description lang="pl_PL">Sprawdzone platformy wymienia README: https://github.com/theyv/magic-subtitles-sync. W Windows analiza dźwięku wymaga zainstalowanego FFmpeg. Domyślnie działa lokalnie. Sparowany lub wpisany serwer domowy otrzymuje dźwięk i czasy kwestii. Dwa przełączniki w ustawieniach, oba domyślnie wyłączone, pozwalają wysyłać 65-sekundowe próbki dźwięku i czasy kwestii z tekstem zastępczym do sync.opensubtitles.com: jeden dotyczy pracy bez serwera domowego, drugi tylko awarii tego serwera. Aby zatrzymać pobieranie próbek, wyłącz dodatek.</description>
+  <license>GPL-2.0-or-later</license>
+  <platform>android linux osx windows</platform>
+ </extension>
+</addon>

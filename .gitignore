@@ -1,0 +1,13 @@
+# Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later
+__pycache__/
+.ruff_cache/
+.DS_Store
+.env
+*.log
+/releases/
+
+# The identity of a home server, and its downloaded model
+/subsync-server/server.key
+/subsync-server/server.pem
+/subsync-server/token
+/subsync-server/vad.onnx

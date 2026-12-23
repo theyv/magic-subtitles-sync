@@ -1,0 +1,311 @@
+# Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: Magic Subtitles Sync 0.6.0\n"
+"PO-Revision-Date: 2026-12-21 00:00+0100\n"
+"Last-Translator: Magic Subtitles Sync\n"
+"Language-Team: French\n"
+"Language: fr_FR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Settings, category. Max 30 characters.
+msgctxt "#32000"
+msgid "Synchronization"
+msgstr "Synchronisation"
+
+#. Settings, group heading. Max 75 characters.
+msgctxt "#32001"
+msgid "Local by default. The cloud is used only if you allow it."
+msgstr "Local par défaut. Le cloud ne sert que si vous l'autorisez."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32002"
+msgid "Allow 65-second audio uploads to OpenSubtitles"
+msgstr "Autoriser l'envoi de 65 s de son à OpenSubtitles"
+
+#. Settings, help text. Max 420 characters.
+msgctxt "#32003"
+msgid "Applies without a home server. If embedded timing is insufficient, send audio clips and cue times with placeholder text automatically to sync.opensubtitles.com. The video URL and subtitle text stay on this device. Once a server is paired or entered, only the switch for a home server failure decides about the cloud."
+msgstr "S'applique sans serveur domestique. Si les temps des sous-titres intégrés ne suffisent pas, des extraits audio et les temps des sous-titres avec un texte fictif sont envoyés automatiquement à sync.opensubtitles.com. L'URL de la vidéo et le texte des sous-titres restent sur cet appareil. Dès qu'un serveur est associé ou saisi, seule l'option prévue en cas de panne du serveur domestique décide du cloud."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32004"
+msgid "Show sync confirmation"
+msgstr "Afficher la confirmation de synchronisation"
+
+#. Settings, help text. Max 260 characters.
+msgctxt "#32005"
+msgid "Show a green badge at the top right when the subtitles are in sync or have been corrected. Failure messages and the waiting panel always appear."
+msgstr "Affiche un badge vert en haut à droite quand les sous-titres sont synchronisés ou ont été corrigés. Les messages d'échec et le panneau d'attente s'affichent toujours."
+
+#. Settings, group heading. Max 40 characters.
+msgctxt "#32006"
+msgid "Home server"
+msgstr "Serveur domestique"
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32007"
+msgid "Server IPv4 address"
+msgstr "Adresse IPv4 du serveur"
+
+#. Settings, help text. Max 260 characters.
+msgctxt "#32008"
+msgid "Use a private address. Blank keeps the paired address. With an entry in either field, only the switch for a home server failure decides about the cloud."
+msgstr "Utilisez une adresse privée. Un champ vide conserve l'adresse associée. Si l'un des deux champs est rempli, seule l'option prévue en cas de panne du serveur domestique décide du cloud."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32009"
+msgid "Service port (default 9473)"
+msgstr "Port du service (9473 par défaut)"
+
+#. Settings, help text. Max 160 characters.
+msgctxt "#32010"
+msgid "Leave blank for 9473. Pairing always uses TCP 9474."
+msgstr "Laissez vide pour 9473. L'association utilise toujours TCP 9474."
+
+#. Settings, label, and title of the pairing dialogs. Max 50 characters.
+msgctxt "#32011"
+msgid "Pair or replace server"
+msgstr "Associer ou remplacer le serveur"
+
+#. Settings, help text. Max 220 characters.
+msgctxt "#32012"
+msgid "Save the address with OK first. Run pair_server.py on the server, then select this action."
+msgstr "Enregistrez d'abord l'adresse avec OK. Lancez ensuite pair_server.py sur le serveur, puis choisissez cette action."
+
+#. Pairing dialog. Max 180 characters.
+msgctxt "#32013"
+msgid "Save a private IPv4 address and a port from 1 to 65535 or leave the port blank."
+msgstr "Enregistrez une adresse IPv4 privée et un port de 1 à 65535, ou laissez le port vide."
+
+#. Pairing dialog, heading of the number input. Max 60 characters.
+msgctxt "#32014"
+msgid "Enter the five digits on the server"
+msgstr "Saisissez les cinq chiffres du serveur"
+
+#. Pairing dialog. Max 120 characters.
+msgctxt "#32015"
+msgid "Code matches. Press Enter on the server now."
+msgstr "Le code est correct. Appuyez maintenant sur Entrée sur le serveur."
+
+#. Pairing dialog. Max 220 characters.
+msgctxt "#32016"
+msgid "Pairing failed. Check the address, ports, certificate and code. Restart pair_server.py to retry."
+msgstr "L'association a échoué. Vérifiez l'adresse, les ports, le certificat et le code. Relancez pair_server.py pour réessayer."
+
+#. Pairing dialog. Max 80 characters.
+msgctxt "#32017"
+msgid "Home server paired."
+msgstr "Serveur domestique associé."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32018"
+msgid "Use the cloud when the home server fails"
+msgstr "Utiliser le cloud si le serveur domestique échoue"
+
+#. Settings, help text. Max 420 characters.
+msgctxt "#32019"
+msgid "Applies with a paired or entered home server. If it fails, send 65-second audio clips and cue times with placeholder text to sync.opensubtitles.com. The video URL and subtitle text stay on this device. With such a server and this switch off, no audio leaves your home: after a server failure, this device analyzes it itself."
+msgstr "S'applique avec un serveur domestique associé ou saisi. S'il échoue, des extraits audio de 65 secondes et les temps des sous-titres avec un texte fictif sont envoyés à sync.opensubtitles.com. L'URL de la vidéo et le texte des sous-titres restent sur cet appareil. Avec un tel serveur et cette option désactivée, aucun son ne quitte votre domicile. En cas de panne, cet appareil fait l'analyse lui-même."
+
+#. Pairing dialog. Max 220 characters.
+msgctxt "#32020"
+msgid "The pairing tool on the server is out of date. Copy the current pair_server.py to the server, start it and try again."
+msgstr "L'outil d'association du serveur n'est plus à jour. Copiez le fichier pair_server.py actuel sur le serveur, lancez-le et réessayez."
+
+#. HUD and failure message, title. Max 32 characters.
+msgctxt "#32021"
+msgid "Subtitle synchronization"
+msgstr "Synchronisation des sous-titres"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32022"
+msgid "Reading a piece of the audio"
+msgstr "Lecture d'un extrait du son"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32023"
+msgid "Comparing speech with the subtitles"
+msgstr "Comparaison des voix et des sous-titres"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32024"
+msgid "Comparing in the OpenSubtitles cloud"
+msgstr "Comparaison dans le cloud OpenSubtitles"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32025"
+msgid "Checking the result once more"
+msgstr "Nouvelle vérification du résultat"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32026"
+msgid "Loading the corrected subtitles"
+msgstr "Chargement des sous-titres corrigés"
+
+#. HUD, line below the stage; {seconds} is the time waited; Play is the button. Max 48 characters.
+msgctxt "#32027"
+msgid "{seconds} s  •  Press Play to skip"
+msgstr "{seconds} s  •  Appuyez sur Play pour passer"
+
+#. Green badge, first result needs no change. Max 28 characters.
+msgctxt "#32028"
+msgid "Subtitles in sync"
+msgstr "Sous-titres synchronisés"
+
+#. Green badge, after a correction. Max 28 characters.
+msgctxt "#32029"
+msgid "Subtitles corrected"
+msgstr "Sous-titres corrigés"
+
+#. HUD after a large correction; {shift} is a signed number such as +2.7. Max 45 characters.
+msgctxt "#32030"
+msgid "Subtitles moved by {shift} s"
+msgstr "Sous-titres décalés de {shift} s"
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32031"
+msgid "Alignment does not work right now. The add-on keeps trying in the background. A green badge at the top right will show when it succeeds."
+msgstr "La synchronisation ne fonctionne pas pour le moment. L'extension continue d'essayer en arrière-plan. Un badge vert apparaîtra en haut à droite dès qu'elle aura réussi."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32032"
+msgid "Alignment will not work for these subtitles."
+msgstr "La synchronisation ne fonctionnera pas avec ces sous-titres."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32033"
+msgid "Alignment will not work for this video."
+msgstr "La synchronisation ne fonctionnera pas avec cette vidéo."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32034"
+msgid "The subtitles keep their current timing for now. The add-on keeps trying in the background. A green badge at the top right will show when it succeeds."
+msgstr "Les sous-titres gardent pour l'instant leur calage actuel. L'extension continue d'essayer en arrière-plan. Un badge vert apparaîtra en haut à droite dès qu'elle aura réussi."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32035"
+msgid "The subtitles keep their current timing. The add-on cannot check them any further."
+msgstr "Les sous-titres gardent leur calage actuel. L'extension ne peut plus les vérifier."
+
+#. Green badge, after a small correction; {shift} is a signed number such as +0.4. Max 40 characters.
+msgctxt "#32036"
+msgid "Subtitles corrected by {shift} s"
+msgstr "Sous-titres corrigés de {shift} s"
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32037"
+msgid "FFmpeg program (Windows only)"
+msgstr "Programme FFmpeg (Windows uniquement)"
+
+#. Settings, help text. Max 260 characters.
+msgctxt "#32038"
+msgid "Used on Windows only. The sound analysis there needs an installed FFmpeg. Select ffmpeg.exe here if the add-on does not find it by itself. Without an entry, it looks in the folders of the PATH variable."
+msgstr "Uniquement sous Windows. L'analyse du son y nécessite FFmpeg. Choisissez ici ffmpeg.exe si l'extension ne le trouve pas elle-même. Sans choix, elle cherche dans les dossiers de la variable PATH."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32040"
+msgid "Kodi could not load the subtitles."
+msgstr "Kodi n'a pas pu charger les sous-titres."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32041"
+msgid "The add-on cannot use this subtitle file."
+msgstr "L'extension ne peut pas utiliser ce fichier de sous-titres."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32042"
+msgid "The connection is too slow for this video."
+msgstr "La connexion est trop lente pour cette vidéo."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32043"
+msgid "The video source does not let the add-on read the sound."
+msgstr "La source de la vidéo ne permet pas à l'extension de lire le son."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32044"
+msgid "The add-on does not support this version of Kodi yet."
+msgstr "L'extension ne prend pas encore en charge cette version de Kodi."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32045"
+msgid "The home server cannot be reached."
+msgstr "Le serveur domestique est injoignable."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32046"
+msgid "The home server did not return a result."
+msgstr "Le serveur domestique n'a renvoyé aucun résultat."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32047"
+msgid "Pair the home server again in the add-on settings."
+msgstr "Associez de nouveau le serveur domestique dans les paramètres de l'extension."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32048"
+msgid "The OpenSubtitles cloud quota is used up, or nearly."
+msgstr "Le quota du cloud OpenSubtitles est épuisé ou presque."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32049"
+msgid "No reliable match between speech and subtitles was found."
+msgstr "Aucune correspondance fiable entre les voix et les sous-titres n'a été trouvée."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32050"
+msgid "The add-on ran into an unexpected problem."
+msgstr "L'extension a rencontré un problème inattendu."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32051"
+msgid "The connection to the video source was interrupted."
+msgstr "La connexion à la source vidéo a été interrompue."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32052"
+msgid "The sound analysis took too long."
+msgstr "L'analyse du son a pris trop de temps."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32053"
+msgid "Kodi did not continue playback after the pause. Press Play."
+msgstr "Kodi n'a pas repris la lecture après la pause. Appuyez sur Play."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32054"
+msgid "Kodi could not load the corrected subtitles."
+msgstr "Kodi n'a pas pu charger les sous-titres corrigés."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32055"
+msgid "The subtitles may be from another version of the film. You can choose another file."
+msgstr "Les sous-titres viennent peut-être d'une autre version du film. Vous pouvez choisir un autre fichier."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32056"
+msgid "Sound analysis on Windows needs FFmpeg. Install it or select ffmpeg.exe in the add-on settings."
+msgstr "Sous Windows, l'analyse du son nécessite FFmpeg. Installez-le ou choisissez ffmpeg.exe dans les paramètres."
+
+#. Message about another add-on, reason. Max 110 characters.
+msgctxt "#32057"
+msgid "The old add-on Audio Subtitle Sync is still on. Switch it off and restart Kodi."
+msgstr "L'ancienne extension Audio Subtitle Sync est encore activée. Désactivez-la et redémarrez Kodi."
+
+#. Message about another add-on, second part after the reason. Max 220 characters.
+msgctxt "#32058"
+msgid "Until then, Magic Subtitles Sync does not correct any subtitles."
+msgstr "D'ici là, Magic Subtitles Sync ne corrige aucun sous-titre."
+
+#. Message about another add-on, reason. Max 110 characters.
+msgctxt "#32059"
+msgid "Magic Subtitles Sync needs version 2 of the add-on OpenSubtitles.com."
+msgstr "Magic Subtitles Sync nécessite la version 2 de l'extension OpenSubtitles.com."
+
+#. Message about another add-on, second part after the reason. Max 220 characters.
+msgctxt "#32060"
+msgid "Without it, this add-on does not notice downloaded subtitles. The README of Magic Subtitles Sync says where to get it."
+msgstr "Sans elle, cette extension ne remarque pas les sous-titres téléchargés. Le README de Magic Subtitles Sync indique où la trouver."

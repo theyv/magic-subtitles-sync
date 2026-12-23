@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later -->
+<addon id="script.subsync.probe" name="Subsync probe (temporary)" version="1.0.0" provider-name="local">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0" />
+    <import addon="script.module.requests" version="2.25.1+matrix.1" />
+  </requires>
+  <extension point="xbmc.python.script" library="default.py" />
+  <extension point="xbmc.addon.metadata">
+    <summary lang="en_GB">Temporary helper for live checks of Magic Subtitles Sync</summary>
+    <platform>all</platform>
+  </extension>
+</addon>

@@ -1,0 +1,311 @@
+# Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later
+msgid ""
+msgstr ""
+"Project-Id-Version: Magic Subtitles Sync 0.6.0\n"
+"PO-Revision-Date: 2026-12-21 00:00+0100\n"
+"Last-Translator: Magic Subtitles Sync\n"
+"Language-Team: Dutch\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. Settings, category. Max 30 characters.
+msgctxt "#32000"
+msgid "Synchronization"
+msgstr "Synchronisatie"
+
+#. Settings, group heading. Max 75 characters.
+msgctxt "#32001"
+msgid "Local by default. The cloud is used only if you allow it."
+msgstr "Standaard lokaal. De cloud wordt alleen gebruikt als u dat toestaat."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32002"
+msgid "Allow 65-second audio uploads to OpenSubtitles"
+msgstr "Verzenden van 65 s geluid naar OpenSubtitles toestaan"
+
+#. Settings, help text. Max 420 characters.
+msgctxt "#32003"
+msgid "Applies without a home server. If embedded timing is insufficient, send audio clips and cue times with placeholder text automatically to sync.opensubtitles.com. The video URL and subtitle text stay on this device. Once a server is paired or entered, only the switch for a home server failure decides about the cloud."
+msgstr "Geldt zonder thuisserver. Als de tijden van de ingebouwde ondertitels niet volstaan, worden geluidsfragmenten en ondertiteltijden met vervangende tekst automatisch naar sync.opensubtitles.com gestuurd. De video-URL en de ondertiteltekst blijven op dit apparaat. Zodra een server is gekoppeld of ingevuld, beslist alleen de schakelaar voor uitval van de thuisserver over de cloud."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32004"
+msgid "Show sync confirmation"
+msgstr "Bevestiging van synchronisatie tonen"
+
+#. Settings, help text. Max 260 characters.
+msgctxt "#32005"
+msgid "Show a green badge at the top right when the subtitles are in sync or have been corrected. Failure messages and the waiting panel always appear."
+msgstr "Toont rechtsboven een groen label als de ondertitels gelijklopen of zijn gecorrigeerd. Foutmeldingen en het wachtvenster verschijnen altijd."
+
+#. Settings, group heading. Max 40 characters.
+msgctxt "#32006"
+msgid "Home server"
+msgstr "Thuisserver"
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32007"
+msgid "Server IPv4 address"
+msgstr "IPv4-adres van de server"
+
+#. Settings, help text. Max 260 characters.
+msgctxt "#32008"
+msgid "Use a private address. Blank keeps the paired address. With an entry in either field, only the switch for a home server failure decides about the cloud."
+msgstr "Gebruik een privéadres. Een leeg veld behoudt het gekoppelde adres. Als een van beide velden is ingevuld, beslist alleen de schakelaar voor uitval van de thuisserver over de cloud."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32009"
+msgid "Service port (default 9473)"
+msgstr "Poort van de dienst (standaard 9473)"
+
+#. Settings, help text. Max 160 characters.
+msgctxt "#32010"
+msgid "Leave blank for 9473. Pairing always uses TCP 9474."
+msgstr "Laat leeg voor 9473. Koppelen gebruikt altijd TCP 9474."
+
+#. Settings, label, and title of the pairing dialogs. Max 50 characters.
+msgctxt "#32011"
+msgid "Pair or replace server"
+msgstr "Server koppelen of vervangen"
+
+#. Settings, help text. Max 220 characters.
+msgctxt "#32012"
+msgid "Save the address with OK first. Run pair_server.py on the server, then select this action."
+msgstr "Sla eerst het adres op met OK. Start daarna pair_server.py op de server en kies deze actie."
+
+#. Pairing dialog. Max 180 characters.
+msgctxt "#32013"
+msgid "Save a private IPv4 address and a port from 1 to 65535 or leave the port blank."
+msgstr "Sla een privé-IPv4-adres op en een poort van 1 tot 65535, of laat de poort leeg."
+
+#. Pairing dialog, heading of the number input. Max 60 characters.
+msgctxt "#32014"
+msgid "Enter the five digits on the server"
+msgstr "Voer de vijf cijfers van de server in"
+
+#. Pairing dialog. Max 120 characters.
+msgctxt "#32015"
+msgid "Code matches. Press Enter on the server now."
+msgstr "De code klopt. Druk nu op Enter op de server."
+
+#. Pairing dialog. Max 220 characters.
+msgctxt "#32016"
+msgid "Pairing failed. Check the address, ports, certificate and code. Restart pair_server.py to retry."
+msgstr "Koppelen is mislukt. Controleer het adres, de poorten, het certificaat en de code. Start pair_server.py opnieuw om het nog eens te proberen."
+
+#. Pairing dialog. Max 80 characters.
+msgctxt "#32017"
+msgid "Home server paired."
+msgstr "De thuisserver is gekoppeld."
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32018"
+msgid "Use the cloud when the home server fails"
+msgstr "De cloud gebruiken als de thuisserver uitvalt"
+
+#. Settings, help text. Max 420 characters.
+msgctxt "#32019"
+msgid "Applies with a paired or entered home server. If it fails, send 65-second audio clips and cue times with placeholder text to sync.opensubtitles.com. The video URL and subtitle text stay on this device. With such a server and this switch off, no audio leaves your home: after a server failure, this device analyzes it itself."
+msgstr "Geldt met een gekoppelde of ingevulde thuisserver. Als die uitvalt, worden geluidsfragmenten van 65 seconden en ondertiteltijden met vervangende tekst naar sync.opensubtitles.com gestuurd. De video-URL en de ondertiteltekst blijven op dit apparaat. Staat deze schakelaar dan uit, dan verlaat geen geluid uw huis: als de server uitvalt, analyseert dit apparaat het geluid zelf."
+
+#. Pairing dialog. Max 220 characters.
+msgctxt "#32020"
+msgid "The pairing tool on the server is out of date. Copy the current pair_server.py to the server, start it and try again."
+msgstr "Het koppelprogramma op de server is verouderd. Kopieer de huidige pair_server.py naar de server, start het en probeer het opnieuw."
+
+#. HUD and failure message, title. Max 32 characters.
+msgctxt "#32021"
+msgid "Subtitle synchronization"
+msgstr "Ondertitelsynchronisatie"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32022"
+msgid "Reading a piece of the audio"
+msgstr "Een stukje geluid wordt gelezen"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32023"
+msgid "Comparing speech with the subtitles"
+msgstr "Spraak en ondertitels worden vergeleken"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32024"
+msgid "Comparing in the OpenSubtitles cloud"
+msgstr "Vergelijken in de OpenSubtitles-cloud"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32025"
+msgid "Checking the result once more"
+msgstr "Het resultaat wordt nog eens gecontroleerd"
+
+#. HUD, stage line. Max 45 characters.
+msgctxt "#32026"
+msgid "Loading the corrected subtitles"
+msgstr "Gecorrigeerde ondertitels worden geladen"
+
+#. HUD, line below the stage; {seconds} is the time waited; Play is the button. Max 48 characters.
+msgctxt "#32027"
+msgid "{seconds} s  •  Press Play to skip"
+msgstr "{seconds} s  •  Druk op Play om over te slaan"
+
+#. Green badge, first result needs no change. Max 28 characters.
+msgctxt "#32028"
+msgid "Subtitles in sync"
+msgstr "Ondertitels lopen gelijk"
+
+#. Green badge, after a correction. Max 28 characters.
+msgctxt "#32029"
+msgid "Subtitles corrected"
+msgstr "Ondertitels gecorrigeerd"
+
+#. HUD after a large correction; {shift} is a signed number such as +2.7. Max 45 characters.
+msgctxt "#32030"
+msgid "Subtitles moved by {shift} s"
+msgstr "Ondertitels {shift} s verschoven"
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32031"
+msgid "Alignment does not work right now. The add-on keeps trying in the background. A green badge at the top right will show when it succeeds."
+msgstr "De synchronisatie werkt nu niet. De add-on blijft het op de achtergrond proberen. Als het lukt, verschijnt rechtsboven een groen label."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32032"
+msgid "Alignment will not work for these subtitles."
+msgstr "De synchronisatie zal niet werken met deze ondertitels."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32033"
+msgid "Alignment will not work for this video."
+msgstr "De synchronisatie zal niet werken met deze video."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32034"
+msgid "The subtitles keep their current timing for now. The add-on keeps trying in the background. A green badge at the top right will show when it succeeds."
+msgstr "De ondertitels houden voorlopig hun huidige timing. De add-on blijft het op de achtergrond proberen. Als het lukt, verschijnt rechtsboven een groen label."
+
+#. Failure message, second part after the reason. Max 220 characters.
+msgctxt "#32035"
+msgid "The subtitles keep their current timing. The add-on cannot check them any further."
+msgstr "De ondertitels houden hun huidige timing. De add-on kan ze niet verder controleren."
+
+#. Green badge, after a small correction; {shift} is a signed number such as +0.4. Max 40 characters.
+msgctxt "#32036"
+msgid "Subtitles corrected by {shift} s"
+msgstr "Ondertitels {shift} s gecorrigeerd"
+
+#. Settings, label. Max 60 characters.
+msgctxt "#32037"
+msgid "FFmpeg program (Windows only)"
+msgstr "FFmpeg-programma (alleen Windows)"
+
+#. Settings, help text. Max 260 characters.
+msgctxt "#32038"
+msgid "Used on Windows only. The sound analysis there needs an installed FFmpeg. Select ffmpeg.exe here if the add-on does not find it by itself. Without an entry, it looks in the folders of the PATH variable."
+msgstr "Alleen op Windows. De geluidsanalyse heeft daar een geïnstalleerde FFmpeg nodig. Kies hier ffmpeg.exe als de add-on het niet zelf vindt. Zonder keuze zoekt de add-on in de mappen van de variabele PATH."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32040"
+msgid "Kodi could not load the subtitles."
+msgstr "Kodi kon de ondertitels niet laden."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32041"
+msgid "The add-on cannot use this subtitle file."
+msgstr "De add-on kan dit ondertitelbestand niet gebruiken."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32042"
+msgid "The connection is too slow for this video."
+msgstr "De verbinding is te traag voor deze video."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32043"
+msgid "The video source does not let the add-on read the sound."
+msgstr "De videobron laat de add-on het geluid niet lezen."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32044"
+msgid "The add-on does not support this version of Kodi yet."
+msgstr "De add-on ondersteunt deze versie van Kodi nog niet."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32045"
+msgid "The home server cannot be reached."
+msgstr "De thuisserver is niet bereikbaar."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32046"
+msgid "The home server did not return a result."
+msgstr "De thuisserver heeft geen resultaat gegeven."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32047"
+msgid "Pair the home server again in the add-on settings."
+msgstr "Koppel de thuisserver opnieuw in de instellingen van de add-on."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32048"
+msgid "The OpenSubtitles cloud quota is used up, or nearly."
+msgstr "Het cloudtegoed van OpenSubtitles is helemaal of bijna op."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32049"
+msgid "No reliable match between speech and subtitles was found."
+msgstr "Er is geen betrouwbare overeenkomst tussen spraak en ondertitels gevonden."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32050"
+msgid "The add-on ran into an unexpected problem."
+msgstr "Er is een onverwacht probleem opgetreden in de add-on."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32051"
+msgid "The connection to the video source was interrupted."
+msgstr "De verbinding met de videobron is verbroken."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32052"
+msgid "The sound analysis took too long."
+msgstr "De geluidsanalyse duurde te lang."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32053"
+msgid "Kodi did not continue playback after the pause. Press Play."
+msgstr "Kodi ging na de pauze niet verder met afspelen. Druk op Play."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32054"
+msgid "Kodi could not load the corrected subtitles."
+msgstr "Kodi kon de gecorrigeerde ondertitels niet laden."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32055"
+msgid "The subtitles may be from another version of the film. You can choose another file."
+msgstr "De ondertitels horen misschien bij een andere versie van de film. U kunt een ander bestand kiezen."
+
+#. Failure message, reason. Max 110 characters.
+msgctxt "#32056"
+msgid "Sound analysis on Windows needs FFmpeg. Install it or select ffmpeg.exe in the add-on settings."
+msgstr "Geluidsanalyse op Windows heeft FFmpeg nodig. Installeer het of kies ffmpeg.exe in de add-on-instellingen."
+
+#. Message about another add-on, reason. Max 110 characters.
+msgctxt "#32057"
+msgid "The old add-on Audio Subtitle Sync is still on. Switch it off and restart Kodi."
+msgstr "De oude add-on Audio Subtitle Sync staat nog aan. Schakel deze uit en start Kodi opnieuw."
+
+#. Message about another add-on, second part after the reason. Max 220 characters.
+msgctxt "#32058"
+msgid "Until then, Magic Subtitles Sync does not correct any subtitles."
+msgstr "Tot die tijd corrigeert Magic Subtitles Sync geen ondertitels."
+
+#. Message about another add-on, reason. Max 110 characters.
+msgctxt "#32059"
+msgid "Magic Subtitles Sync needs version 2 of the add-on OpenSubtitles.com."
+msgstr "Magic Subtitles Sync heeft versie 2 van de add-on OpenSubtitles.com nodig."
+
+#. Message about another add-on, second part after the reason. Max 220 characters.
+msgctxt "#32060"
+msgid "Without it, this add-on does not notice downloaded subtitles. The README of Magic Subtitles Sync says where to get it."
+msgstr "Zonder die versie merkt deze add-on gedownloade ondertitels niet op. In de README van Magic Subtitles Sync staat waar u die vindt."

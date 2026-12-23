@@ -1,0 +1,29 @@
+# Copyright (C) 2026 theyv. SPDX-License-Identifier: AGPL-3.0-or-later
+[Unit]
+Description=Dialogue timing for Magic Subtitles Sync
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=simple
+User=subsync
+Group=subsync
+WorkingDirectory=/opt/subsync
+ExecStart=/opt/subsync/venv/bin/python -B /opt/subsync/server.py
+Restart=on-failure
+RestartSec=10s
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1
+NoNewPrivileges=yes
+UMask=0077
+LimitCORE=0
+LimitNOFILE=64
+TasksMax=16
+CPUQuota=100%
+MemoryMax=256M
+MemorySwapMax=0
+RestrictAddressFamilies=AF_INET AF_UNIX AF_NETLINK
+IPAddressDeny=any
+IPAddressAllow=10.0.0.0/8 172.16.0.0/12 192.168.0.0/16
+
+[Install]
+WantedBy=multi-user.target

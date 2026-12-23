@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Copyright (C) 2026 theyv. SPDX-License-Identifier: GPL-2.0-or-later -->
+<settings version="1">
+  <section id="service.magic.subsync">
+    <category id="sync" label="32000">
+      <group id="1" label="32001">
+        <setting id="allow_cloud" type="boolean" label="32002" help="32003">
+          <level>0</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="2" label="32006">
+        <setting id="lan_host" type="string" label="32007" help="32008">
+          <level>0</level>
+          <default/>
+          <constraints><allowempty>true</allowempty></constraints>
+          <control type="edit" format="string"/>
+        </setting>
+        <setting id="lan_port" type="string" label="32009" help="32010">
+          <level>0</level>
+          <default/>
+          <constraints><allowempty>true</allowempty></constraints>
+          <control type="edit" format="string"/>
+        </setting>
+        <setting id="pair_server" type="action" label="32011" help="32012">
+          <level>0</level>
+          <data>RunScript(special://home/addons/service.magic.subsync/pair.py)</data>
+          <control type="button" format="action"><close>true</close></control>
+        </setting>
+        <setting id="cloud_fallback" type="boolean" label="32018" help="32019">
+          <level>0</level>
+          <default>false</default>
+          <control type="toggle"/>
+        </setting>
+      </group>
+      <group id="3">
+        <setting id="show_sync" type="boolean" label="32004" help="32005">
+          <level>0</level>
+          <default>true</default>
+          <control type="toggle"/>
+        </setting>
+        <setting id="ffmpeg_path" type="path" label="32037" help="32038">
+          <level>0</level>
+          <default/>
+          <constraints>
+            <allowempty>true</allowempty>
+            <masking>executable</masking>
+          </constraints>
+          <control type="button" format="file"><heading>32037</heading></control>
+        </setting>
+      </group>
+    </category>
+  </section>
+</settings>
